@@ -1,0 +1,82 @@
+{
+  "total_rows": 145392,
+  "date_start": "01 Jan 2002",
+  "date_end": "03 Aug 2018",
+  "train_rows": 144504,
+  "train_start": "01 Jan 2002",
+  "train_end": "27 Jun 2018",
+  "val_rows": 168,
+  "val_start": "27 Jun 2018",
+  "val_end": "04 Jul 2018",
+  "test_rows": 720,
+  "test_start": "04 Jul 2018",
+  "test_end": "03 Aug 2018",
+  "trend_strength": 0.8901,
+  "seasonal_strength": 0.8642,
+  "sarima_order": [
+    3,
+    1,
+    0
+  ],
+  "sarima_seasonal": [
+    1,
+    1,
+    0,
+    24
+  ],
+  "sarima_aic": 28455.61,
+  "sarima_window": 2000,
+  "lstm_train_hours": 26280,
+  "lb_lag24_pval": 0.0,
+  "lb_lag48_pval": 0.0,
+  "lstm_best_epoch": 5,
+  "lstm_best_val_loss": 0.027416,
+  "lstm_total_params": 30488,
+  "results": {
+    "HW_Mul": {
+      "MAE": 4531.2,
+      "RMSE": 5376.3,
+      "MAPE": 12.41,
+      "time_s": 10.5
+    },
+    "SARIMA": {
+      "MAE": 3095.4,
+      "RMSE": 4253.7,
+      "MAPE": 8.18,
+      "time_s": 242.2
+    },
+    "LSTM": {
+      "MAE": 3527.4,
+      "RMSE": 4586.3,
+      "MAPE": 9.2,
+      "time_s": 94.9
+    }
+  },
+  "best_model": "SARIMA",
+  "season_stats": {
+    "Winter": {
+      "mean": 33503.0,
+      "std": 4666.0,
+      "min": 19583.0,
+      "max": 49877.0
+    },
+    "Spring": {
+      "mean": 29035.0,
+      "std": 4607.0,
+      "min": 19247.0,
+      "max": 53057.0
+    },
+    "Summer": {
+      "mean": 36095.0,
+      "std": 7948.0,
+      "min": 19695.0,
+      "max": 62009.0
+    },
+    "Fall": {
+      "mean": 29626.0,
+      "std": 5183.0,
+      "min": 14544.0,
+      "max": 56336.0
+    }
+  }
+}
